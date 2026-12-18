@@ -1,4 +1,5 @@
 # AthlosLab 🚀
+This is platform a read practice learn and compete different coding languages
 
 > **An interactive developer-first learning platform and competitive coding arena for C, C++, Java, and Python.**
 
@@ -85,4 +86,5 @@ AthlosLab/
 │   └── vite.config.js      # Vite build configuration
 │
 └── README.md
+
 
